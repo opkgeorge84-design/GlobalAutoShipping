@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Track Shipment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Track Your Shipment</h1>
+</header>
+
+<div class="tracker">
+  <input type="text" id="trackingID" placeholder="Enter Tracking ID">
+  <button onclick="track()">Track</button>
+</div>
+
+<div id="result"></div>
+
+<!-- 🌍 Map -->
+<div id="map" style="height: 400px; margin: 30px;"></div>
+
+<!-- Leaflet -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
